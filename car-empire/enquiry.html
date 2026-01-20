@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Enquiry | Car Empire Valsad</title>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="assets/img/logo.jpeg" alt="Car Empire Valsad"/>
+      <div class="title">
+        Car Empire Valsad
+        <small>Send Enquiry</small>
+      </div>
+    </a>
+
+    <nav class="links">
+      <a class="link" href="index.html">Home</a>
+      <a class="link" href="available.html">Available Cars</a>
+      <a class="link active" href="enquiry.html">Enquiry</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="glass" style="max-width:400px;margin:20px auto;padding:15px">
+    <h2>Send Enquiry</h2>
+    <p class="heroP">Fill details and click WhatsApp. It will open WhatsApp app with message ready.</p>
+
+    <form id="enquiryForm">
+      <div style="margin-bottom:14px">
+        <label>Name</label>
+        <input required id="name" class="input"/>
+      </div>
+
+      <div style="margin-bottom:14px">
+        <label>Your Phone / WhatsApp</label>
+        <input required id="phone" class="input" placeholder="e.g. 9876543210"/>
+      </div>
+
+      <div style="margin-bottom:14px">
+        <label>Car Interested In</label>
+        <input id="car" class="input" placeholder="e.g. 2017 Hyundai i20"/>
+      </div>
+
+      <div style="margin-bottom:18px">
+        <label>Message</label>
+        <textarea id="message" class="input" rows="4"
+          placeholder="I am interested in this car. Please contact me."></textarea>
+      </div>
+
+      <button class="btn whatsapp" type="submit">Send on WhatsApp</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footerRow">
+    <div>© <span id="year"></span> Car Empire Valsad</div>
+    <div>WhatsApp: +91 8160612554</div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/enquiry.js"></script>
+</body>
+</html>

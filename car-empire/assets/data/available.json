@@ -1,0 +1,162 @@
+[
+  {
+    "id": "A001",
+    "make": "Hyundai",
+    "model": "i20",
+    "year": 2017,
+    "km": 54000,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "owner": "Single Owner",
+    "price": 525000,
+    "images": [
+      "assets/img/cars/A001/1.jpeg",
+      "assets/img/cars/A001/2.jpeg",
+      "assets/img/cars/A001/3.jpeg",
+      "assets/img/cars/A001/4.jpeg",
+      "assets/img/cars/A001/5.jpeg",
+      "assets/img/cars/A001/6.jpeg"
+    ],
+    "description": "Excellent condition. Smooth drive. Ready to transfer."
+  },
+   {
+    "id": "A002",
+    "make": "Hyundai",
+    "model": "i20",
+    "year": 2017,
+    "km": 54000,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "owner": "Single Owner",
+    "price": 525000,
+    "images": [
+      "assets/img/cars/A002/1.jpeg",
+      "assets/img/cars/A002/2.jpeg",
+      "assets/img/cars/A002/3.jpeg",
+      "assets/img/cars/A002/4.jpeg",
+      "assets/img/cars/A002/5.jpeg",
+      "assets/img/cars/A002/6.jpeg"
+    ],
+    "description": "Excellent condition. Smooth drive. Ready to transfer."
+  },
+   {
+    "id": "A003",
+    "make": "Hyundai",
+    "model": "i20",
+    "year": 2017,
+    "km": 54000,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "owner": "Single Owner",
+    "price": 525000,
+    "images": [
+      "assets/img/cars/A003/1.jpeg",
+      "assets/img/cars/A003/2.jpeg",
+      "assets/img/cars/A003/3.jpeg",
+      "assets/img/cars/A003/4.jpeg",
+      "assets/img/cars/A003/5.jpeg",
+      "assets/img/cars/A003/6.jpeg"
+    ],
+    "description": "Excellent condition. Smooth drive. Ready to transfer."
+  },
+   {
+    "id": "A004",
+    "make": "Hyundai",
+    "model": "i20",
+    "year": 2017,
+    "km": 54000,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "owner": "Single Owner",
+    "price": 525000,
+    "images": [
+      "assets/img/cars/A004/1.jpeg",
+      "assets/img/cars/A004/2.jpeg",
+      "assets/img/cars/A004/3.jpeg",
+      "assets/img/cars/A004/4.jpeg",
+      "assets/img/cars/A004/5.jpeg",
+      "assets/img/cars/A004/6.jpeg"
+    ],
+    "description": "Excellent condition. Smooth drive. Ready to transfer."
+  },
+   {
+    "id": "A005",
+    "make": "Hyundai",
+    "model": "i20",
+    "year": 2017,
+    "km": 54000,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "owner": "Single Owner",
+    "price": 525000,
+    "images": [
+      "assets/img/cars/A005/1.jpeg",
+      "assets/img/cars/A005/2.jpeg",
+      "assets/img/cars/A005/3.jpeg",
+      "assets/img/cars/A005/4.jpeg",
+      "assets/img/cars/A005/5.jpeg",
+      "assets/img/cars/A005/6.jpeg"
+    ],
+    "description": "Excellent condition. Smooth drive. Ready to transfer."
+  },
+   {
+    "id": "A006",
+    "make": "Hyundai",
+    "model": "i20",
+    "year": 2017,
+    "km": 54000,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "owner": "Single Owner",
+    "price": 525000,
+    "images": [
+      "assets/img/cars/A006/1.jpeg",
+      "assets/img/cars/A006/2.jpeg",
+      "assets/img/cars/A006/3.jpeg",
+      "assets/img/cars/A006/4.jpeg",
+      "assets/img/cars/A006/5.jpeg",
+      "assets/img/cars/A006/6.jpeg"
+    ],
+    "description": "Excellent condition. Smooth drive. Ready to transfer."
+  },
+    {
+    "id": "A007",
+    "make": "Hyundai",
+    "model": "i20",
+    "year": 2017,
+    "km": 54000,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "owner": "Single Owner",
+    "price": 525000,
+    "images": [
+      "assets/img/cars/A007/1.jpeg",
+      "assets/img/cars/A007/2.jpeg",
+      "assets/img/cars/A007/3.jpeg",
+      "assets/img/cars/A007/4.jpeg",
+      "assets/img/cars/A007/5.jpeg",
+      "assets/img/cars/A007/6.jpeg"
+    ],
+    "description": "Excellent condition. Smooth drive. Ready to transfer."
+  },
+    {
+    "id": "A008",
+    "make": "Hyundai",
+    "model": "i20",
+    "year": 2017,
+    "km": 54000,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "owner": "Single Owner",
+    "price": 525000,
+    "images": [
+      "assets/img/cars/A008/1.jpeg",
+      "assets/img/cars/A008/2.jpeg",
+      "assets/img/cars/A008/3.jpeg",
+      "assets/img/cars/A008/4.jpeg",
+      "assets/img/cars/A008/5.jpeg",
+      "assets/img/cars/A008/6.jpeg"
+    ],
+    "description": "Excellent condition. Smooth drive. Ready to transfer."
+  }
+]

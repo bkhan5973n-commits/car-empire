@@ -1,0 +1,745 @@
+:root{
+  /* Luxury Indian saffron-gold theme (premium, elegant) */
+  --bg0:#120B05;
+  --bg1:#1A0F06;
+  --bg2:#2A1407;
+
+  --saffron:#FF7A00;
+  --gold:#FFD27A;
+  --gold2:#FFC44D;
+
+  --text: rgba(255,255,255,.92);
+  --muted: rgba(255,255,255,.72);
+
+  --card: rgba(255,255,255,.06);
+  --stroke: rgba(255,255,255,.12);
+  --shadow: 0 18px 55px rgba(0,0,0,.55);
+
+  --radius: 22px;
+  --radius2: 16px;
+
+  --max: 1160px;
+}
+
+*{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; }
+
+body{
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  color: var(--text);
+  background:
+    radial-gradient(1100px 700px at 15% 18%, rgba(255,122,0,.22), transparent 58%),
+    radial-gradient(900px 600px at 88% 14%, rgba(255,210,122,.18), transparent 55%),
+    radial-gradient(900px 600px at 78% 92%, rgba(255,196,77,.12), transparent 55%),
+    linear-gradient(180deg, var(--bg0), var(--bg2));
+  min-height:100vh;
+}
+
+a{ color: inherit; text-decoration:none; }
+img{ max-width:100%; display:block; }
+.container{ max-width: var(--max); margin:0 auto; padding: 22px; }
+
+/* Glass card */
+.glass{
+  background: linear-gradient(135deg, rgba(255,255,255,.08), rgba(255,255,255,.03));
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+}
+
+/* Header */
+.topbar{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(18,11,5,.70);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 16px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  font-weight: 900;
+  letter-spacing: .2px;
+}
+
+.logo{
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  object-fit: cover;
+  border: 1px solid rgba(255,210,122,.35);
+  background: rgba(255,255,255,.06);
+  box-shadow: 0 12px 30px rgba(0,0,0,.35);
+}
+
+.title{
+  line-height: 1.1;
+}
+.title small{
+  display:block;
+  margin-top: 4px;
+  font-weight: 800;
+  font-size: 12px;
+  color: rgba(255,210,122,.95);
+  letter-spacing: .35px;
+}
+
+/* Nav links */
+.links{
+  display:flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content:flex-end;
+}
+
+.link{
+  padding: 10px 14px;
+  border-radius: 999px;
+  color: rgba(255,255,255,.80);
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.04);
+  transition: 180ms ease;
+  font-weight: 800;
+}
+
+.link:hover{
+  border-color: rgba(255,210,122,.35);
+  background: rgba(255,210,122,.08);
+  transform: translateY(-1px);
+}
+
+.link.active{
+  border-color: rgba(255,210,122,.55);
+  background: linear-gradient(135deg, rgba(255,210,122,.18), rgba(255,122,0,.10));
+  color: rgba(255,255,255,.95);
+}
+
+/* Hero */
+.hero{ padding: 18px 0 8px; }
+.heroGrid{
+  display:grid;
+  grid-template-columns: 1.35fr .65fr;
+  gap: 18px;
+}
+@media (max-width: 900px){
+  .heroGrid{ grid-template-columns: 1fr; }
+}
+
+.heroCard{ padding: 24px; }
+
+.heroTitle{
+  margin: 0 0 12px;
+  font-size: clamp(34px, 4vw, 52px);
+  letter-spacing: -0.8px;
+  line-height: 1.05;
+}
+
+.heroTitle span{
+  background: linear-gradient(90deg, var(--gold), var(--gold2), var(--saffron));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.heroP{
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 16px;
+  max-width: 66ch;
+}
+
+.pills{
+  display:flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.pill{
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.04);
+  color: rgba(255,255,255,.82);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Buttons */
+.ctaRow{
+  display:flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.btn{
+  padding: 12px 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(255,255,255,.05);
+  color: rgba(255,255,255,.92);
+  font-weight: 900;
+  cursor: pointer;
+  transition: 180ms ease;
+}
+
+.btn:hover{
+  transform: translateY(-1px);
+  border-color: rgba(255,210,122,.35);
+}
+
+.btn.primary{
+  border-color: rgba(255,210,122,.45);
+  background: linear-gradient(135deg, rgba(255,210,122,.28), rgba(255,122,0,.14));
+  box-shadow: 0 16px 40px rgba(255,122,0,.12);
+}
+
+.btn.whatsapp{
+  border-color: rgba(34,197,94,.45);
+  background: linear-gradient(135deg, rgba(34,197,94,.32), rgba(34,197,94,.12));
+  box-shadow: 0 16px 40px rgba(34,197,94,.12);
+}
+
+/* Side card */
+.sideCard{ padding: 18px; }
+.sideCard h3{ margin: 0 0 12px; font-size: 18px; }
+
+.kv{ display:grid; gap: 10px; }
+.kvRow{
+  display:flex;
+  justify-content:space-between;
+  gap: 14px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.04);
+  color: rgba(255,255,255,.78);
+}
+.kvRow b{
+  color: rgba(255,255,255,.95);
+  font-weight: 900;
+  text-align: right;
+}
+
+/* Sections */
+.section{ margin: 26px 0; }
+.sectionHeader{
+  display:flex;
+  justify-content:space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  align-items: baseline;
+}
+.sectionHeader h2{ margin:0; font-size: 28px; letter-spacing: -0.2px; }
+.sectionHeader p{ margin:0; color: var(--muted); }
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+@media (max-width: 900px){ .grid{ grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px){ .grid{ grid-template-columns: 1fr; } }
+
+/* Footer */
+.footer{
+  border-top: 1px solid rgba(255,255,255,.08);
+  padding: 18px 0 30px;
+  margin-top: 28px;
+  color: rgba(255,255,255,.70);
+  font-size: 13px;
+}
+.footerRow{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap: 10px;
+}
+
+/* Floating WhatsApp */
+.fab{
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  padding: 14px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(34,197,94,.45);
+  background: linear-gradient(135deg, rgba(34,197,94,.32), rgba(34,197,94,.12));
+  color: rgba(255,255,255,.95);
+  font-weight: 950;
+  box-shadow: 0 18px 45px rgba(0,0,0,.45);
+}
+
+/* Inputs (make enquiry page look elegant) */
+input, textarea{
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(255,255,255,.06);
+  color: rgba(255,255,255,.92);
+  outline: none;
+}
+label{
+  display:block;
+  margin-bottom: 6px;
+  font-weight: 850;
+  color: rgba(255,255,255,.86);
+}
+textarea{ resize: vertical; }
+
+
+
+
+/* =========================
+   LUXURY AVAILABLE CAR CARD
+   ========================= */
+
+/* Improve card border + shadow */
+.carCard.glass{
+  border: 1px solid rgba(255,210,122,.18) !important;
+  box-shadow: 0 18px 55px rgba(0,0,0,.55) !important;
+  overflow: hidden;
+  transition: 200ms ease;
+}
+
+.carCard.glass:hover{
+  transform: translateY(-3px);
+  border-color: rgba(255,210,122,.35) !important;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65) !important;
+}
+
+/* Make image smaller + consistent for future many cars */
+.carImg{
+  height: 350px !important;       
+  width: 500px;/* smaller than before */
+  object-fit: cover;
+}
+
+/* Better spacing */
+.carBody{
+  padding: 16px 18px !important;
+}
+
+/* Title + description polish */
+.carTitle{
+  font-size: 20px !important;
+  letter-spacing: -0.2px;
+}
+
+.desc{
+  line-height: 1.55;
+}
+
+/* Chips slightly premium */
+.chip{
+  border: 1px solid rgba(255,255,255,.12) !important;
+  background: rgba(255,255,255,.04) !important;
+}
+
+/* Price row */
+.priceRow{
+  margin-top: 12px !important;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+
+/* Status badge more luxury */
+.status.available{
+  border: 1px solid rgba(255,210,122,.45) !important;
+  background: linear-gradient(135deg, rgba(255,210,122,.18), rgba(255,122,0,.10)) !important;
+  color: rgba(255,255,255,.95) !important;
+}
+
+/* ===== Buttons row styling ===== */
+.ctaRow{
+  align-items: center;
+}
+
+/* Base button polish */
+.btn{
+  border-radius: 16px !important;
+  border: 1px solid rgba(255,255,255,.14) !important;
+  box-shadow: none !important;
+}
+
+/* "Click for more images" button (luxury secondary) */
+.btn.more{
+  background: rgba(255,255,255,.04) !important;
+  border: 1px solid rgba(255,210,122,.22) !important;
+  color: rgba(255,255,255,.92) !important;
+}
+
+/* Hover = orange luxury glow */
+.btn.more:hover{
+  background: linear-gradient(135deg, rgba(255,210,122,.22), rgba(255,122,0,.12)) !important;
+  border-color: rgba(255,210,122,.55) !important;
+  box-shadow: 0 16px 40px rgba(255,122,0,.14) !important;
+}
+
+/* Enquire button already green – make it more premium */
+.btn.whatsapp{
+  border-color: rgba(34,197,94,.55) !important;
+  box-shadow: 0 16px 40px rgba(34,197,94,.12) !important;
+}
+
+
+
+/* Search / filter bar spacing */
+.toolbar{
+  margin-bottom: 28px;   /* ⬅️ THIS creates clean gap */
+}
+
+
+
+.modal{ position:fixed; inset:0; background:rgba(0,0,0,.78); display:none; align-items:center; justify-content:center; z-index:999; padding:16px; }
+.modal.show{ display:flex; }
+.modalBox{ width:95%; max-width:1100px; background:rgba(20,12,6,.96); border:1px solid rgba(255,255,255,.14); border-radius:24px; padding:16px; }
+.modalHeader{ display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.modalHeader .x{ background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.14); color:#fff; padding:8px 12px; border-radius:12px; cursor:pointer; }
+.modalContent{ display:grid; grid-template-columns:2fr 1fr; gap:16px; }
+@media(max-width:900px){ .modalContent{ grid-template-columns:1fr; } }
+.viewer{ border-radius:18px; overflow:hidden; background:#000; border:1px solid rgba(255,255,255,.10); }
+.viewer img{ width:100%; height:420px; object-fit:contain; background:#000; }
+.thumbs{ display:flex; gap:10px; margin-top:10px; flex-wrap:wrap; }
+.thumb{ width:86px; height:62px; border-radius:12px; overflow:hidden; border:1px solid rgba(255,255,255,.18); background:rgba(255,255,255,.03); cursor:pointer; padding:0; }
+.thumb img{ width:100%; height:100%; object-fit:cover; }
+.modalSide{ border:1px solid rgba(255,255,255,.12); border-radius:18px; background:rgba(255,255,255,.04); padding:14px; }
+
+
+
+
+
+/* ===== QUICK FIX: Available page looks luxury again ===== */
+
+/* Space between search bar and cards */
+.toolbar.glass{ margin-bottom: 22px; }
+
+/* Grid: consistent spacing */
+#grid.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+/* Card: premium border + shadow */
+.carCard{
+  border-radius: 26px;
+  border: 1px solid rgba(255,210,122,.22);
+  background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+  box-shadow: 0 22px 60px rgba(0,0,0,.45);
+  overflow:hidden;
+  transition: 180ms ease;
+}
+.carCard:hover{
+  transform: translateY(-2px);
+  border-color: rgba(255,210,122,.40);
+}
+
+/* Image: perfect ratio (no oversized look) */
+.carMedia{
+  width:100%;
+  aspect-ratio: 16/9;
+  overflow:hidden;
+  background: rgba(0,0,0,.25);
+  border-bottom: 1px solid rgba(255,210,122,.12);
+}
+.carImg{
+  width:100%;
+  height:100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Body spacing */
+.carBody{ padding: 16px; }
+.carTitle{ margin: 0 0 10px; font-size: 22px; }
+
+/* Chips: remove ugly boxed look */
+.meta{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:10px; }
+.chip{
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: 800;
+  border: 1px solid rgba(255,210,122,.22);
+  background: rgba(255,255,255,.04);
+  color: rgba(255,255,255,.90);
+}
+
+/* Description: neat */
+.desc{
+  color: rgba(255,255,255,.78);
+  line-height: 1.45;
+  margin-top: 6px;
+}
+
+/* Price row */
+.priceRow{
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,.10);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 10px;
+}
+.price{ font-size: 20px; }
+.status{
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 950;
+  border: 1px solid rgba(255,210,122,.30);
+  background: rgba(255,210,122,.12);
+}
+
+/* Buttons: premium */
+.cardActions{ display:flex; gap:12px; margin-top: 14px; }
+.cardActions .btn{
+  flex:1;
+  padding: 12px 14px;
+  border-radius: 16px;
+  font-weight: 950;
+}
+
+/* View Photos hover = orange gold */
+.btn.photos{
+  border: 1px solid rgba(255,210,122,.28);
+  background: rgba(255,255,255,.04);
+}
+.btn.photos:hover{
+  background: linear-gradient(135deg, rgba(255,210,122,.26), rgba(255,122,0,.14));
+  border-color: rgba(255,210,122,.60);
+}
+
+/* Enquire button: richer green */
+.btn.enquire{
+  border: 1px solid rgba(34,197,94,.45);
+  background: linear-gradient(135deg, rgba(34,197,94,.34), rgba(34,197,94,.12));
+}
+.btn.enquire:hover{ border-color: rgba(34,197,94,.70); }
+
+/* ===== Modal gallery: better balance ===== */
+.modalBox{ border-radius: 26px; }
+.viewer img{ height: 460px; }
+.thumbs{ gap:12px; margin-top: 14px; }
+.thumb{
+  width: 92px;
+  height: 66px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,210,122,.22);
+  background: rgba(255,255,255,.04);
+}
+.thumb:hover{ border-color: rgba(255,210,122,.60); }
+
+/* Right panel: cleaner text */
+.modalSide{
+  border-radius: 20px;
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.12);
+}
+.modalPrice{ font-size: 20px; font-weight: 950; }
+.modalDesc{ margin-top: 8px; line-height: 1.5; }
+
+
+/* ===== Compact grid for 100 cars ===== */
+#grid.grid{
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important;
+  gap: 16px !important;
+}
+
+/* Compact card */
+.carCard{
+  border-radius: 22px !important;
+}
+
+/* Make image SMALL + consistent */
+.carMedia{
+  aspect-ratio: 16 / 10 !important;   /* compact */
+  max-height: 170px !important;       /* prevents giant cards */
+}
+
+.carImg{
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
+
+/* Smaller text spacing */
+.carBody{ padding: 14px !important; }
+.carTitle{ font-size: 18px !important; margin-bottom: 8px !important; }
+.meta{ gap: 8px !important; }
+.chip{ padding: 6px 10px !important; font-size: 12px !important; }
+.desc{ -webkit-line-clamp: 2 !important; }
+.cardActions .btn{ padding: 10px 12px !important; }
+
+
+/* ===== CarGurus-style cards (compact) ===== */
+
+/* Grid for many cars */
+#grid.grid{
+  display:grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+  gap: 18px !important;
+  align-items: start !important;
+}
+
+/* Card base */
+.carCard{
+  background: rgba(255,255,255,.95) !important;
+  color: #111 !important;
+  border: 1px solid rgba(0,0,0,.10) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 10px 26px rgba(0,0,0,.18) !important;
+  overflow: hidden !important;
+  transform: none !important;
+}
+.carCard:hover{
+  box-shadow: 0 14px 34px rgba(0,0,0,.22) !important;
+}
+
+/* Image top */
+.carMedia{
+  aspect-ratio: 16/10 !important;
+  max-height: 190px !important;
+  background: #f3f3f3 !important;
+  border-bottom: 1px solid rgba(0,0,0,.08) !important;
+}
+.carImg{
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+/* Body */
+.carBody{ padding: 14px !important; }
+.carTitle{
+  font-size: 20px !important;
+  font-weight: 900 !important;
+  margin: 4px 0 8px !important;
+  color: #111 !important;
+}
+
+/* Chips like small info line */
+.meta{ gap: 8px !important; margin-bottom: 10px !important; }
+.chip{
+  background: #f6f6f6 !important;
+  border: 1px solid rgba(0,0,0,.10) !important;
+  color: #222 !important;
+  font-weight: 700 !important;
+  padding: 6px 10px !important;
+  font-size: 12px !important;
+}
+
+/* Description (1 line) */
+.desc{
+  color: #444 !important;
+  font-size: 13px !important;
+  margin: 8px 0 10px !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 1 !important;
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+}
+
+/* Price row (big price) */
+.priceRow{
+  border-top: 1px solid rgba(0,0,0,.10) !important;
+  padding-top: 12px !important;
+  margin-top: 10px !important;
+}
+.price{
+  font-size: 24px !important;
+  font-weight: 950 !important;
+  color: #111 !important;
+}
+
+/* Hide AVAILABLE badge (CarGurus style) */
+.status{ display:none !important; }
+
+/* Buttons */
+.cardActions{ display:flex !important; gap: 10px !important; margin-top: 14px !important; }
+.cardActions .btn{
+  flex: 1 !important;
+  padding: 12px 12px !important;
+  border-radius: 12px !important;
+  font-weight: 900 !important;
+}
+
+/* View Photos = outline + orange hover */
+.btn.photos{
+  background: #fff !important;
+  border: 2px solid rgba(255,122,0,.35) !important;
+  color: #111 !important;
+}
+.btn.photos:hover{
+  background: rgba(255,122,0,.12) !important;
+  border-color: rgba(255,122,0,.75) !important;
+}
+
+/* Enquire = solid green */
+.btn.enquire{
+  background: linear-gradient(135deg, rgba(34,197,94,.95), rgba(34,197,94,.72)) !important;
+  border: 2px solid rgba(34,197,94,.40) !important;
+  color: #fff !important;
+}
+.btn.enquire:hover{
+  filter: brightness(1.03);
+}
+/* === FIX CAR CARD WIDTH (CarGurus style) === */
+#grid.grid{
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)) !important;
+  gap: 20px !important;
+  align-items: stretch !important;
+}
+
+/* On large screens show more cards */
+@media (min-width: 1200px){
+  #grid.grid{
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+}
+
+/* Tablet */
+@media (max-width: 992px){
+  #grid.grid{
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px){
+  #grid.grid{
+    grid-template-columns: 1fr !important;
+  }
+}
+.carMedia{
+  aspect-ratio: 16 / 9 !important;
+  max-height: 180px !important;
+  overflow: hidden !important;
+}
+
+.carImg{
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+.carCard{
+  max-width: 100% !important;
+}

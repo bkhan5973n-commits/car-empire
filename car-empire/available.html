@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Available Cars | Car Empire Valsad</title>
+  <meta name="description" content="Browse available used cars at Car Empire Valsad with photos and instant WhatsApp enquiry."/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="assets/img/logo.jpeg" alt="Car Empire Valsad"/>
+      <div class="title">
+        Car Empire Valsad
+        <small>Available Cars</small>
+      </div>
+    </a>
+
+    <nav class="links">
+      <a class="link" href="index.html">Home</a>
+      <a class="link active" href="available.html">Available Cars</a>
+      <a class="link" href="enquiry.html">Enquiry</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+    <div class="sectionHeader">
+      <h2>Available Cars</h2>
+      <p>Click “View Photos” to see more images.</p>
+    </div>
+
+    <div class="toolbar glass">
+      <input id="search" type="text" placeholder="Search (Swift, petrol, 2018, automatic...)"/>
+      <select id="make"></select>
+    </div>
+
+    <div id="grid" class="grid"></div>
+  </section>
+</main>
+
+<a class="fab" href="https://wa.me/918160612554" target="_blank" rel="noopener">
+  WhatsApp • Chat Now
+</a>
+
+<footer class="footer">
+  <div class="container footerRow">
+    <div>© <span id="year"></span> Car Empire Valsad</div>
+    <div>Phone/WhatsApp: +91 8160612554</div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/cars.js" defer></script>
+
+<script>
+  // Safe init: runs only after scripts are loaded
+  window.addEventListener("DOMContentLoaded", () => {
+    if (typeof initCarsPage !== "function") {
+      const grid = document.getElementById("grid");
+      grid.innerHTML =
+        '<div class="emptyBox">cars.js not loaded. Check path: assets/js/cars.js</div>';
+      return;
+    }
+
+    initCarsPage({
+      dataUrl: "assets/data/available.json",
+      gridId: "grid",
+      status: "available"
+    });
+  });
+</script>
+
+</body>
+</html>
